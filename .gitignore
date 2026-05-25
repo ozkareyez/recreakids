@@ -45,3 +45,14 @@ next-env.d.ts
 AGENTS.md
 CLAUDE.md
 skills-lock.json
+
+# Editor temp files
+*.swp
+*.swo
+*~
+
+# Exported WhatsApp pages (generated)
+public/galeria/WhatsApp.html
+public/galeria/WhatsApp1.html
+public/galeria/WhatsApp_files/
+public/galeria/WhatsApp1_files/

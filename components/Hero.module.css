@@ -1,0 +1,122 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 500px;
+  max-height: 850px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(7, 31, 79, 0.92) 0%,
+    rgba(7, 31, 79, 0.6) 40%,
+    rgba(36, 186, 240, 0.35) 70%,
+    rgba(171, 85, 108, 0.2) 100%
+  );
+  z-index: 1;
+}
+
+.bg {
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  animation: fadeInUp 0.8s ease;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--navy);
+  font-family: var(--font-oswald);
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 6px 20px;
+  border-radius: 50px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-family: var(--font-oswald);
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--white);
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.highlightCyan {
+  color: var(--cyan);
+}
+
+.highlightYellow {
+  color: var(--yellow);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 36px;
+  max-width: 560px;
+  line-height: 1.7;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btnOutline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 32px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: var(--font-oswald);
+  border: 2px solid var(--white);
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.25s;
+  cursor: pointer;
+}
+
+.btnOutline:hover {
+  background: var(--white);
+  color: var(--navy);
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    max-height: none;
+    min-height: 90vh;
+  }
+  .title {
+    font-size: 2.4rem;
+  }
+  .subtitle {
+    font-size: 1rem;
+  }
+  .actions {
+    flex-direction: column;
+  }
+  .actions a {
+    justify-content: center;
+  }
+}
