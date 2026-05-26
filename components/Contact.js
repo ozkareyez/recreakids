@@ -64,6 +64,18 @@ export default function Contact() {
                 </div>
               </div>
             ))}
+            <div className={styles.map}>
+              <iframe
+                src="https://maps.google.com/maps?q=3.4906988,-76.4884747&z=15&output=embed"
+                width="100%"
+                height="220"
+                style={{ border: 0, borderRadius: 14 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Ubicación Recreakids"
+              />
+            </div>
           </div>
 
           <form className={styles.form} onSubmit={handleSubmit}>

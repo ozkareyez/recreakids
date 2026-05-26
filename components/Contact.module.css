@@ -76,6 +76,13 @@
   align-self: flex-start;
 }
 
+.map {
+  margin-top: 8px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
 @media (max-width: 768px) {
   .grid {
     grid-template-columns: 1fr;

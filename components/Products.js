@@ -42,9 +42,9 @@ export default function Products() {
                 <Image
                   src={p.src}
                   alt={p.title}
-                  width={400}
-                  height={260}
+                  fill
                   className={styles.image}
+                  sizes="(max-width: 768px) 100vw, (max-width: 992px) 50vw, 33vw"
                 />
               </div>
               <div className={styles.body}>
