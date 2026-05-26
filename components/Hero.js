@@ -16,10 +16,9 @@ export default function Hero() {
       <div className={`container ${styles.content}`}>
         <span className={styles.badge}>Calidad y seguridad</span>
         <h1 className={styles.title}>
-          Fabricamos{" "}
-          <span className={styles.highlightCyan}>estructuras</span> y{" "}
-          <span className={styles.highlightYellow}>juegos infantiles</span> de
-          alta calidad
+          Fábrica de{" "}
+          <span className={styles.highlightCyan}>parques infantiles</span> y{" "}
+          <span className={styles.highlightYellow}>estructuras</span> en Cali
         </h1>
         <p className={styles.subtitle}>
           M&aacute;s de 15 a&ntilde;os construyendo espacios seguros y

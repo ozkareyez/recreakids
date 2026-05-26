@@ -5,7 +5,7 @@ import styles from "./WhatsAppButton.module.css";
 export default function WhatsAppButton() {
   return (
     <a
-      href="https://wa.me/573133396263?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20productos"
+      href="https://wa.me/573133396263?text=Hola%20Recreakids%2C%20vi%20su%20p%C3%A1gina%20web%20y%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20y%20cotizar%20una%20estructura%20de%20juegos%20infantiles."
       target="_blank"
       rel="noopener noreferrer"
       className={styles.button}

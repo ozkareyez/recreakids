@@ -28,7 +28,7 @@ export default function Services() {
   return (
     <section id="servicios" className="section section-alt">
       <div className="container">
-        <h2 className="section-title">Servicios</h2>
+        <h2 className="section-title">Diseño, fabricación e instalación en Cali</h2>
         <p className="section-subtitle">
           Te acompañamos en todo el proceso, desde la idea hasta la instalación
         </p>

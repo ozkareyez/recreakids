@@ -36,7 +36,7 @@ export default function Contact() {
 
     const { nombre, email, telefono, mensaje } = form;
     const whatsappMsg = encodeURIComponent(
-      `*Nuevo mensaje desde la web*\n\n*Nombre:* ${nombre}\n*Email:* ${email}\n*Teléfono:* ${telefono}\n*Mensaje:* ${mensaje}`
+      `Hola Recreakids, soy ${nombre}. Vi su página web y me gustaría cotizar una estructura de juegos infantiles.\n\n*Teléfono:* ${telefono}\n*Email:* ${email}\n*Mensaje:* ${mensaje}`
     );
     const mailtoBody = encodeURIComponent(
       `Nombre: ${nombre}\nEmail: ${email}\nTeléfono: ${telefono}\nMensaje: ${mensaje}`
@@ -49,7 +49,7 @@ export default function Contact() {
   return (
     <section id="contacto" className="section">
       <div className="container">
-        <h2 className="section-title">Contacto</h2>
+        <h2 className="section-title">Cotiza tu estructura de juegos en Cali</h2>
         <p className="section-subtitle">
           Solicita una cotizaci&oacute;n o consulta nuestros servicios
         </p>

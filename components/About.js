@@ -28,7 +28,7 @@ export default function About() {
           </div>
           <div className={styles.text}>
             <h2 className="section-title" style={{ textAlign: "left" }}>
-              Sobre nosotros
+              Fábrica de juegos infantiles en Cali
             </h2>
             <p className={styles.desc}>
               Somos una f&aacute;brica especializada en el dise&ntilde;o y

@@ -82,6 +82,10 @@
   display: none;
 }
 
+.drawerSocial {
+  display: none;
+}
+
 @media (max-width: 768px) {
   .inner {
     height: 80px;
@@ -158,5 +162,32 @@
     background: linear-gradient(135deg, var(--cyan), #6dd5fa);
     color: var(--white);
     box-shadow: 0 4px 12px rgba(36, 186, 240, 0.35);
+  }
+
+  .drawerSocial {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(7, 31, 79, 0.1);
+  }
+
+  .socialLink {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    color: var(--cyan);
+    border: 1px solid rgba(36, 186, 240, 0.3);
+    transition: all 0.2s;
+  }
+
+  .socialLink:hover {
+    color: var(--white);
+    background: var(--cyan);
+    border-color: var(--cyan);
   }
 }

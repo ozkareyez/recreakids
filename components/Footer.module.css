@@ -37,19 +37,18 @@
 .link {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  font-size: 0.9rem;
-  font-weight: 600;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
   color: var(--cyan);
-  transition: color 0.2s;
-  padding: 8px 16px;
-  border-radius: 50px;
   border: 1px solid rgba(36, 186, 240, 0.3);
+  transition: all 0.2s;
 }
 
 .link:hover {
   color: var(--white);
-  background: rgba(36, 186, 240, 0.15);
+  background: var(--cyan);
   border-color: var(--cyan);
 }
 

@@ -26,7 +26,7 @@ export default function Products() {
   return (
     <section id="productos" className="section section-alt">
       <div className="container">
-        <h2 className="section-title">Nuestros productos</h2>
+        <h2 className="section-title">Estructuras de juegos modulares de alta seguridad</h2>
         <p className="section-subtitle">
           Ofrecemos soluciones completas en fabricaci&oacute;n de estructuras y
           juegos para espacios infantiles
