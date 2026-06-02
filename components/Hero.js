@@ -21,16 +21,16 @@ export default function Hero() {
           <span className={styles.highlightYellow}>estructuras</span> en Cali
         </h1>
         <p className={styles.subtitle}>
-          M&aacute;s de 15 a&ntilde;os construyendo espacios seguros y
-          divertidos para ni&ntilde;os en todo el pa&iacute;s. Dise&ntilde;o,
-          fabricaci&oacute;n e instalaci&oacute;n profesional.
+          M&aacute;s de 15 a&ntilde;os fabricando parques infantiles seguros
+          para colegios, conjuntos residenciales y fincas en Cali y todo
+          Colombia.
         </p>
         <div className={styles.actions}>
           <a href="#productos" className="btn btn-primary">
-            Ver productos <ArrowRight size={18} />
+            Ver modelos disponibles <ArrowRight size={18} />
           </a>
           <a href="#contacto" className={styles.btnOutline}>
-            Solicitar cotizaci&oacute;n
+            Cotizar mi proyecto
           </a>
         </div>
       </div>

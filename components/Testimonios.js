@@ -2,22 +2,22 @@ import styles from "./Testimonios.module.css";
 
 const testimonios = [
   {
-    texto: "Instalaron los juegos en nuestro colegio en tiempo récord. Los niños están fascinados y los profesores tranquilos sabiendo que todo cumple con las normas de seguridad.",
+    texto: "Instalaron los juegos en tiempo récord. Los niños no paran de jugar y los profesores tranquilos porque todo cumple normas de seguridad.",
     autor: "Colegio Los Álamos",
     lugar: "Cali",
   },
   {
-    texto: "Buscábamos una fábrica de parques infantiles en Cali que nos ofreciera estructuras modulares de alta seguridad. Recreakids superó nuestras expectativas en diseño y calidad.",
+    texto: "Buscábamos un fabricante de parques infantiles en Cali con estructuras modulares seguras. Recreakids nos dio más de lo que esperábamos en diseño y calidad.",
     autor: "Conjunto Residencial Bosques del Valle",
     lugar: "Cali",
   },
   {
-    texto: "El mantenimiento que le hicieron a nuestros juegos infantiles quedó impecable. Soldadura, pintura y fijaciones como nuevos. Totalmente recomendados.",
+    texto: "El mantenimiento quedó impecable. Soldadura, pintura y fijaciones quedaron como nuevos. Los recomiendo sin reserva.",
     autor: "Finca Recreativa El Encanto",
     lugar: "Jamundí",
   },
   {
-    texto: "Nos diseñaron una estructura personalizada para el parque de la urbanización. Quedó hermosa y los niños no paran de jugar. Excelente servicio postventa.",
+    texto: "Diseñaron una estructura personalizada para nuestra urbanización. Quedó hermosa y los niños no paran de jugar. El servicio postventa, excelente.",
     autor: "Urbanización Altos de la Fuente",
     lugar: "Palmira",
   },
@@ -29,8 +29,8 @@ export default function Testimonios() {
       <div className="container">
         <h2 className="section-title">Lo que dicen nuestros clientes en Cali</h2>
         <p className="section-subtitle">
-          Reseñas reales de colegios, conjuntos cerrados y fincas que confiaron
-          en nosotros
+          Esto es lo que dicen colegios, conjuntos residenciales y fincas que ya
+          trabajaron con nosotros.
         </p>
         <div className={styles.grid}>
           {testimonios.map((t) => (

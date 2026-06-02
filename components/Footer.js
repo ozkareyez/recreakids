@@ -8,8 +8,8 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={`container ${styles.inner}`}>
         <p className={styles.copy}>
-          &copy; {new Date().getFullYear()} Estructuras &amp; Juegos Infantiles.
-          Todos los derechos reservados.
+          &copy; {new Date().getFullYear()} Recreakids. Todos los derechos
+          reservados.
         </p>
         <div className={styles.links}>
           <a href="https://www.facebook.com/share/18YD15B2v9/" target="_blank" rel="noopener noreferrer" className={styles.link} aria-label="Facebook">

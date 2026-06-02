@@ -5,22 +5,22 @@ const services = [
   {
     icon: Ruler,
     title: "Diseño",
-    desc: "Creamos planos y diseños personalizados según tu espacio y necesidades específicas.",
+    desc: "Te entregamos los planos antes de fabricar. Ves exactamente cómo quedará tu parque antes de que empecemos.",
   },
   {
     icon: Wrench,
     title: "Fabricación",
-    desc: "Producimos cada pieza con materiales certificados y soldadura de alta calidad.",
+    desc: "Cada pieza se produce con acero estructural certificado y pintura electrostática libre de plomo. Sin atajos.",
   },
   {
     icon: Truck,
     title: "Instalación",
-    desc: "Transportamos e instalamos todo el equipo en sitio, garantizando seguridad y acabado.",
+    desc: "Llegamos, instalamos y dejamos todo funcionando. Tú no tienes que preocuparte por nada.",
   },
   {
     icon: ShieldCheck,
     title: "Garantía",
-    desc: "Respaldo total en cada proyecto con garantía de fabricación y servicio postventa.",
+    desc: "Si algo no queda bien, lo arreglamos. Respaldamos cada proyecto con garantía de fabricación y servicio postventa.",
   },
 ];
 
@@ -30,7 +30,8 @@ export default function Services() {
       <div className="container">
         <h2 className="section-title">Diseño, fabricación e instalación en Cali</h2>
         <p className="section-subtitle">
-          Te acompañamos en todo el proceso, desde la idea hasta la instalación
+          Desde la primera idea hasta el &uacute;ltimo tornillo &mdash; te
+          acompañamos en cada paso para que tu proyecto quede como lo imaginaste.
         </p>
         <div className={styles.grid}>
           {services.map((s, i) => (

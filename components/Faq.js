@@ -31,8 +31,8 @@ export default function Faq() {
           Preguntas frecuentes sobre parques infantiles en Cali
         </h2>
         <p className="section-subtitle">
-          Resolvemos tus dudas sobre mantenimiento, seguridad, instalación y
-          diseños personalizados
+          Todo lo que necesitas saber sobre mantenimiento, seguridad, instalación
+          y diseños personalizados.
         </p>
         <div className={styles.grid}>
           {faqs.map((item) => (

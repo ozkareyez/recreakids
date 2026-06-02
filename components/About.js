@@ -31,17 +31,17 @@ export default function About() {
               Fábrica de juegos infantiles en Cali
             </h2>
             <p className={styles.desc}>
-              Somos una f&aacute;brica especializada en el dise&ntilde;o y
-              fabricaci&oacute;n de estructuras met&aacute;licas y juegos
-              infantiles. Trabajamos con materiales de primera calidad
-              certificados, garantizando la seguridad y durabilidad de cada
-              producto.
+              Fabricamos parques infantiles y estructuras met&aacute;licas en
+              Cali desde hace m&aacute;s de 15 a&ntilde;os. Usamos acero
+              estructural certificado y pintura electrost&aacute;tica libre de
+              plomo para que cada juego dure a&ntilde;os sin perder color ni
+              resistencia.
             </p>
             <p className={styles.desc}>
-              Nuestro equipo de ingenieros y dise&ntilde;adores crea soluciones
-              a medida para parques, colegios, plazas y centros recreativos.
-              Cada proyecto se ejecuta bajo estrictos est&aacute;ndares de
-              calidad y normas de seguridad.
+              Dise&ntilde;amos cada proyecto a la medida del espacio disponible.
+              Ya sea un colegio, un conjunto residencial o una finca, el
+              resultado es un parque seguro que los ni&ntilde;os aprovechan al
+              m&aacute;ximo.
             </p>
             <div className={styles.stats}>
               {stats.map((s) => (

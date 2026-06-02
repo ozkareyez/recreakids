@@ -36,7 +36,7 @@ export default function Contact() {
 
     const { nombre, email, telefono, mensaje } = form;
     const whatsappMsg = encodeURIComponent(
-      `Hola Recreakids, soy ${nombre}. Vi su página web y me gustaría cotizar una estructura de juegos infantiles.\n\n*Teléfono:* ${telefono}\n*Email:* ${email}\n*Mensaje:* ${mensaje}`
+      `Hola Recreakids, soy ${nombre}. Vi su página web y quiero cotizar un proyecto de juegos infantiles.\n\n*Teléfono:* ${telefono}\n*Email:* ${email}\n*Mensaje:* ${mensaje}`
     );
     const mailtoBody = encodeURIComponent(
       `Nombre: ${nombre}\nEmail: ${email}\nTeléfono: ${telefono}\nMensaje: ${mensaje}`
@@ -51,7 +51,8 @@ export default function Contact() {
       <div className="container">
         <h2 className="section-title">Cotiza tu estructura de juegos en Cali</h2>
         <p className="section-subtitle">
-          Solicita una cotizaci&oacute;n o consulta nuestros servicios
+          Cu&eacute;ntanos qu&eacute; necesitas y te enviamos una cotizaci&oacute;n
+          sin compromiso en menos de 24 horas.
         </p>
         <div className={styles.grid}>
           <div className={styles.info}>
@@ -115,7 +116,7 @@ export default function Contact() {
               required
             />
             <button type="submit" className="btn btn-primary">
-              Enviar mensaje
+              Cotizar mi proyecto
             </button>
           </form>
         </div>

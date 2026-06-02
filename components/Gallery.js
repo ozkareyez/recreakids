@@ -25,9 +25,10 @@ export default function Gallery() {
   return (
     <section id="galeria" className="section section-alt">
       <div className="container">
-        <h2 className="section-title">Galer&iacute;a</h2>
+        <h2 className="section-title">Proyectos fabricados en Cali</h2>
         <p className="section-subtitle">
-          Conoce algunos de nuestros trabajos realizados
+          As&iacute; se ven nuestros parques infantiles y estructuras met&aacute;licas
+          una vez instalados
         </p>
         <div className={styles.grid}>
           {media.map((item, i) => (

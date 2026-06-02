@@ -5,7 +5,7 @@ const proyectos = [
   {
     titulo: "Parque infantil para conjunto residencial",
     descripcion:
-      "Diseño y fabricación de juegos modulares con torre, resbaladilla y columpios para las áreas comunes del conjunto. Estructura metálica con pintura electrostática y pisos en caucho.",
+      "Los niños de Bosques del Valle ahora tienen un parque donde jugar sin riesgo. Torre con resbaladilla, columpios y pisos en caucho que amortiguan las caídas. Todo fabricado con acero y pintura libre de plomo.",
     cliente: "Conjunto Residencial Bosques del Valle",
     lugar: "Cali",
     img: "/galeria/3.jpg",
@@ -15,7 +15,7 @@ const proyectos = [
   {
     titulo: "Estructura multijuego para colegio",
     descripcion:
-      "Juego modular infantil con pasamanos, escaleras y tobogán doble instalado en el patio principal del colegio. Diseñado para niños de 2 a 12 años con alturas controladas.",
+      "Pasamanos, escaleras y tobogán doble instalados en el patio principal. Con alturas controladas para niños de 2 a 12 años, los profesores están tranquilos mientras los niños juegan.",
     cliente: "Colegio Los Álamos",
     lugar: "Cali",
     img: "/galeria/6.jpg",
@@ -25,7 +25,7 @@ const proyectos = [
   {
     titulo: "Diseño personalizado para finca recreativa",
     descripcion:
-      "Proyecto a medida con zona de juegos infantil, pérgola metálica y mobiliario complementario. Diseño único en colores personalizados según los requisitos del cliente.",
+      "Un diseño único que combina zona de juegos infantil, pérgola metálica y mobiliario a juego. Los colores los eligió el cliente. El resultado: un espacio que los niños no quieren soltar.",
     cliente: "Finca Recreativa El Encanto",
     lugar: "Jamundí",
     img: "/galeria/13.jpeg",
@@ -42,8 +42,8 @@ export default function Proyectos() {
           Proyectos realizados en Cali y la regi&oacute;n
         </h2>
         <p className="section-subtitle">
-          Conoce algunos de los parques infantiles y estructuras que hemos
-          fabricado e instalado
+          Cada proyecto es diferente. Estos son algunos de los parques que hemos
+          fabricado e instalado en Cali y la regi&oacute;n.
         </p>
         <div className={styles.grid}>
           {proyectos.map((p) => (
@@ -69,7 +69,7 @@ export default function Proyectos() {
                   rel="noopener noreferrer"
                   className="btn btn-primary"
                 >
-                  Cotizar proyecto similar
+                  Quiero un proyecto como este
                 </a>
               </div>
             </article>
